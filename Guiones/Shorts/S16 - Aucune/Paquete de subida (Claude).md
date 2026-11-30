@@ -17,3 +17,7 @@ Could anything have saved France after Sedan? What would you have done?
 
 ## SETTINGS
 No es para niños · Contenido alterado: No · Inglés (Reino Unido) · Educación
+
+## ESTADO (29-nov)
+- TikTok publicado 29-nov 17:02; YouTube listo para Publicar. Video relacionado provisional: Germany Won Battles.
+

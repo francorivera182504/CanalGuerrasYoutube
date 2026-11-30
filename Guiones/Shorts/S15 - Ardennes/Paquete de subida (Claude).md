@@ -17,3 +17,7 @@ Was the Ardennes a French mistake or a German gamble that just worked?
 
 ## SETTINGS
 No es para niños · Contenido alterado: No · Inglés (Reino Unido) · Educación
+
+## ESTADO (29-nov)
+- YouTube programado 29-nov 22:00 (GMT-5) (Franco presiona Programar); TikTok programado 22:00. Video relacionado provisional: Germany Won Battles.
+
