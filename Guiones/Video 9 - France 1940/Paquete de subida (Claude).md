@@ -1,4 +1,4 @@
-# Paquete de subida — Video 9 (Claude, Codex sin tokens)
+﻿# Paquete de subida — Video 9 (Claude, Codex sin tokens)
 
 ## TITLE
 How France Fell in Six Weeks (1940)
@@ -39,6 +39,6 @@ Revisar a las 24 h el CTR y a las 48 h la retención en 0:00–1:00 (hook con bo
 
 ## ESTADO (30-nov, Claude)
 - YouTube: subido el máster 1080p (https://youtu.be/xGG4n39z5BU), título, descripción con capítulos, 23 etiquetas, Inglés RU, subtítulos SRT, Test & Compare A/B/C (6 WEEKS / THE FOREST / NONE.), Público. Falta que Franco presione **Publicar** cuando termine la verificación.
-- TikTok: página de subida abierta para el máster.
+- TikTok: no (los largos no se suben a TikTok).
 - Shorts: S16 publicado (TikTok) / listo para Publicar (YouTube); S15 programado 29-nov 22:00 en TikTok y YouTube. Cambiar su video relacionado al largo cuando esté público.
 
