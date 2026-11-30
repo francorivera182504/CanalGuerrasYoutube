@@ -1,0 +1,1633 @@
+{
+  "title": "How France Fell in Six Weeks",
+  "voice": "en-GB-RyanNeural",
+  "scenes": [
+    {
+      "id": "001",
+      "chapter": "I. SIX WEEKS",
+      "style": "MAP",
+      "headline": "",
+      "text": "In May 1940, German tanks tore through France in a matter of days.",
+      "start_seconds": 0.0,
+      "duration_seconds": 5.0009
+    },
+    {
+      "id": "002",
+      "chapter": "I. SIX WEEKS",
+      "style": "MAP",
+      "headline": "",
+      "text": "On the tenth of May, Germany attacked the Netherlands, Belgium and Luxembourg at the same time.",
+      "start_seconds": 5.0009,
+      "duration_seconds": 6.0029
+    },
+    {
+      "id": "003",
+      "chapter": "I. SIX WEEKS",
+      "style": "MAP",
+      "headline": "",
+      "text": "Three days later, German troops were crossing the River Meuse at Sedan.",
+      "start_seconds": 11.0038,
+      "duration_seconds": 4.6677
+    },
+    {
+      "id": "004",
+      "chapter": "I. SIX WEEKS",
+      "style": "MAP",
+      "headline": "",
+      "text": "Ten days after the attack began, German tanks reached the English Channel.",
+      "start_seconds": 15.6715,
+      "duration_seconds": 4.7343
+    },
+    {
+      "id": "005",
+      "chapter": "I. SIX WEEKS",
+      "style": "MAP",
+      "headline": "",
+      "text": "By the middle of June, the German army was marching through Paris.",
+      "start_seconds": 20.4058,
+      "duration_seconds": 4.2933
+    },
+    {
+      "id": "006",
+      "chapter": "I. SIX WEEKS",
+      "style": "MAP",
+      "headline": "",
+      "text": "And on the twenty-second of June, France signed an armistice.",
+      "start_seconds": 24.6991,
+      "duration_seconds": 3.9734
+    },
+    {
+      "id": "007",
+      "chapter": "I. SIX WEEKS",
+      "style": "MAP",
+      "headline": "",
+      "text": "The whole campaign lasted about six weeks.",
+      "start_seconds": 28.6725,
+      "duration_seconds": 3.1592
+    },
+    {
+      "id": "008",
+      "chapter": "I. SIX WEEKS",
+      "style": "MAP",
+      "headline": "",
+      "text": "France had one of the largest armies in the world.",
+      "start_seconds": 31.8317,
+      "duration_seconds": 3.2658
+    },
+    {
+      "id": "009",
+      "chapter": "I. SIX WEEKS",
+      "style": "MAP",
+      "headline": "",
+      "text": "It had more tanks than Germany, and many of them were better armoured.",
+      "start_seconds": 35.0975,
+      "duration_seconds": 4.0534
+    },
+    {
+      "id": "010",
+      "chapter": "I. SIX WEEKS",
+      "style": "MAP",
+      "headline": "",
+      "text": "It had a powerful ally in Britain, and months of warning that war was coming.",
+      "start_seconds": 39.1509,
+      "duration_seconds": 4.7477
+    },
+    {
+      "id": "011",
+      "chapter": "I. SIX WEEKS",
+      "style": "MAP",
+      "headline": "",
+      "text": "So how did one of the great military powers of Europe collapse so fast?",
+      "start_seconds": 43.8986,
+      "duration_seconds": 4.44
+    },
+    {
+      "id": "012",
+      "chapter": "I. SIX WEEKS",
+      "style": "MAP",
+      "headline": "",
+      "text": "The answer is not one mistake, but a chain of them.",
+      "start_seconds": 48.3385,
+      "duration_seconds": 3.5191
+    },
+    {
+      "id": "013",
+      "chapter": "I. SIX WEEKS",
+      "style": "MAP",
+      "headline": "",
+      "text": "It begins with a wall, a forest, and a plan that almost nobody expected.",
+      "start_seconds": 51.8576,
+      "duration_seconds": 5.162
+    },
+    {
+      "id": "x01",
+      "chapter": "I. SIX WEEKS",
+      "style": "MAP",
+      "headline": "",
+      "text": "To see how it happened, we have to follow the campaign day by day, and look at the decisions made on both sides.",
+      "start_seconds": 57.0196,
+      "duration_seconds": 6.8838
+    },
+    {
+      "id": "014",
+      "chapter": "II. THE WALL",
+      "style": "MAP",
+      "headline": "",
+      "text": "To understand 1940, you have to start in 1918.",
+      "start_seconds": 63.9034,
+      "duration_seconds": 4.521
+    },
+    {
+      "id": "015",
+      "chapter": "II. THE WALL",
+      "style": "MAP",
+      "headline": "",
+      "text": "France had won the First World War, but the victory cost around one point four million French soldiers killed.",
+      "start_seconds": 68.4244,
+      "duration_seconds": 6.8304
+    },
+    {
+      "id": "016",
+      "chapter": "II. THE WALL",
+      "style": "MAP",
+      "headline": "",
+      "text": "Much of the fighting had taken place on French soil, in the north and east of the country.",
+      "start_seconds": 75.2549,
+      "duration_seconds": 5.2153
+    },
+    {
+      "id": "017",
+      "chapter": "II. THE WALL",
+      "style": "MAP",
+      "headline": "",
+      "text": "French leaders were determined that this would never happen again.",
+      "start_seconds": 80.4702,
+      "duration_seconds": 3.7068
+    },
+    {
+      "id": "018",
+      "chapter": "II. THE WALL",
+      "style": "MAP",
+      "headline": "",
+      "text": "Their answer was the Maginot Line, a chain of concrete fortresses along the border with Germany.",
+      "start_seconds": 84.177,
+      "duration_seconds": 5.6952
+    },
+    {
+      "id": "019",
+      "chapter": "II. THE WALL",
+      "style": "MAP",
+      "headline": "",
+      "text": "It had underground barracks, railways, artillery turrets and supplies for long sieges.",
+      "start_seconds": 89.8722,
+      "duration_seconds": 5.9496
+    },
+    {
+      "id": "020",
+      "chapter": "II. THE WALL",
+      "style": "MAP",
+      "headline": "",
+      "text": "The line was built to make a direct German attack across the border too costly.",
+      "start_seconds": 95.8217,
+      "duration_seconds": 4.641
+    },
+    {
+      "id": "021",
+      "chapter": "II. THE WALL",
+      "style": "MAP",
+      "headline": "",
+      "text": "But it did not cover the whole frontier.",
+      "start_seconds": 100.4628,
+      "duration_seconds": 2.5716
+    },
+    {
+      "id": "022",
+      "chapter": "II. THE WALL",
+      "style": "MAP",
+      "headline": "",
+      "text": "Its main fortifications ran along the German border and ended near Luxembourg.",
+      "start_seconds": 103.0343,
+      "duration_seconds": 5.0009
+    },
+    {
+      "id": "023",
+      "chapter": "II. THE WALL",
+      "style": "MAP",
+      "headline": "",
+      "text": "Further north lay Belgium, a neutral country.",
+      "start_seconds": 108.0352,
+      "duration_seconds": 3.3058
+    },
+    {
+      "id": "024",
+      "chapter": "II. THE WALL",
+      "style": "MAP",
+      "headline": "",
+      "text": "Belgium did not want French troops on its soil before an attack, because it hoped to stay out of the war.",
+      "start_seconds": 111.341,
+      "duration_seconds": 5.9496
+    },
+    {
+      "id": "025",
+      "chapter": "II. THE WALL",
+      "style": "MAP",
+      "headline": "",
+      "text": "French planners expected that if Germany attacked, it would come through Belgium, as it had in 1914.",
+      "start_seconds": 117.2906,
+      "duration_seconds": 6.6971
+    },
+    {
+      "id": "026",
+      "chapter": "II. THE WALL",
+      "style": "MAP",
+      "headline": "",
+      "text": "So the plan was simple on paper.",
+      "start_seconds": 123.9878,
+      "duration_seconds": 2.4782
+    },
+    {
+      "id": "027",
+      "chapter": "II. THE WALL",
+      "style": "MAP",
+      "headline": "",
+      "text": "The Maginot Line would hold the east, while the best French armies and the British would rush north into Belgium to meet the Germans there.",
+      "start_seconds": 126.466,
+      "duration_seconds": 7.7247
+    },
+    {
+      "id": "028",
+      "chapter": "II. THE WALL",
+      "style": "MAP",
+      "headline": "",
+      "text": "Between those two areas lay the Ardennes, a region of hills, narrow roads and thick forest.",
+      "start_seconds": 134.1907,
+      "duration_seconds": 6.7771
+    },
+    {
+      "id": "029",
+      "chapter": "II. THE WALL",
+      "style": "MAP",
+      "headline": "",
+      "text": "French commanders believed a large modern army would need a long time to get through it.",
+      "start_seconds": 140.9678,
+      "duration_seconds": 4.9076
+    },
+    {
+      "id": "030",
+      "chapter": "II. THE WALL",
+      "style": "MAP",
+      "headline": "",
+      "text": "If the Germans tried, the French expected to have days, perhaps weeks, to bring up reinforcements.",
+      "start_seconds": 145.8754,
+      "duration_seconds": 6.6705
+    },
+    {
+      "id": "031",
+      "chapter": "II. THE WALL",
+      "style": "MAP",
+      "headline": "",
+      "text": "That belief would turn out to be the most expensive mistake of the campaign.",
+      "start_seconds": 152.5459,
+      "duration_seconds": 4.3466
+    },
+    {
+      "id": "x02",
+      "chapter": "II. THE WALL",
+      "style": "MAP",
+      "headline": "",
+      "text": "The Ardennes was not empty, and it was not completely unguarded.",
+      "start_seconds": 156.8925,
+      "duration_seconds": 4.2667
+    },
+    {
+      "id": "x03",
+      "chapter": "II. THE WALL",
+      "style": "MAP",
+      "headline": "",
+      "text": "But the French troops placed behind it were among the weakest in the army, because commanders thought the forest itself would do most of the work.",
+      "start_seconds": 161.1592,
+      "duration_seconds": 7.3114
+    },
+    {
+      "id": "032",
+      "chapter": "III. THE PHONEY WAR",
+      "style": "MAP",
+      "headline": "",
+      "text": "Britain and France declared war on Germany in September 1939, after Germany invaded Poland.",
+      "start_seconds": 168.4706,
+      "duration_seconds": 7.1104
+    },
+    {
+      "id": "033",
+      "chapter": "III. THE PHONEY WAR",
+      "style": "MAP",
+      "headline": "",
+      "text": "Then, on the Western Front, very little happened.",
+      "start_seconds": 175.581,
+      "duration_seconds": 3.6391
+    },
+    {
+      "id": "034",
+      "chapter": "III. THE PHONEY WAR",
+      "style": "MAP",
+      "headline": "",
+      "text": "For months, soldiers waited along the border, and the period became known as the Phoney War.",
+      "start_seconds": 179.2201,
+      "duration_seconds": 5.7763
+    },
+    {
+      "id": "035",
+      "chapter": "III. THE PHONEY WAR",
+      "style": "MAP",
+      "headline": "",
+      "text": "The French army was large, but much of its thinking was built around careful, methodical battle.",
+      "start_seconds": 184.9963,
+      "duration_seconds": 6.0162
+    },
+    {
+      "id": "036",
+      "chapter": "III. THE PHONEY WAR",
+      "style": "MAP",
+      "headline": "",
+      "text": "Units were expected to advance step by step, with artillery support and firm orders from above.",
+      "start_seconds": 191.0125,
+      "duration_seconds": 6.0829
+    },
+    {
+      "id": "037",
+      "chapter": "III. THE PHONEY WAR",
+      "style": "MAP",
+      "headline": "",
+      "text": "Communication often depended on telephone lines and messengers.",
+      "start_seconds": 197.0954,
+      "duration_seconds": 4.1867
+    },
+    {
+      "id": "038",
+      "chapter": "III. THE PHONEY WAR",
+      "style": "MAP",
+      "headline": "",
+      "text": "Many French tanks had no radios at all.",
+      "start_seconds": 201.2821,
+      "duration_seconds": 3.1325
+    },
+    {
+      "id": "x04",
+      "chapter": "III. THE PHONEY WAR",
+      "style": "MAP",
+      "headline": "",
+      "text": "A tank commander who saw an opportunity often had no quick way to tell anyone else about it.",
+      "start_seconds": 204.4146,
+      "duration_seconds": 5.5752
+    },
+    {
+      "id": "x05",
+      "chapter": "III. THE PHONEY WAR",
+      "style": "MAP",
+      "headline": "",
+      "text": "Orders could take hours to travel from headquarters to the front.",
+      "start_seconds": 209.9898,
+      "duration_seconds": 3.8268
+    },
+    {
+      "id": "039",
+      "chapter": "III. THE PHONEY WAR",
+      "style": "MAP",
+      "headline": "",
+      "text": "That would not matter much in a slow war, but it would matter enormously in a fast one.",
+      "start_seconds": 213.8166,
+      "duration_seconds": 5.2553
+    },
+    {
+      "id": "040",
+      "chapter": "III. THE PHONEY WAR",
+      "style": "MAP",
+      "headline": "",
+      "text": "Germany had prepared differently.",
+      "start_seconds": 219.0719,
+      "duration_seconds": 2.4249
+    },
+    {
+      "id": "041",
+      "chapter": "III. THE PHONEY WAR",
+      "style": "MAP",
+      "headline": "",
+      "text": "Its tanks were concentrated in panzer divisions, with motorised infantry, artillery and aircraft working together.",
+      "start_seconds": 221.4968,
+      "duration_seconds": 7.4447
+    },
+    {
+      "id": "042",
+      "chapter": "III. THE PHONEY WAR",
+      "style": "MAP",
+      "headline": "",
+      "text": "Most German tanks had radios, so commanders could change plans while moving.",
+      "start_seconds": 228.9416,
+      "duration_seconds": 5.3486
+    },
+    {
+      "id": "043",
+      "chapter": "III. THE PHONEY WAR",
+      "style": "MAP",
+      "headline": "",
+      "text": "German tanks were not stronger one by one, but they were organised to move fast and hit hard in one place.",
+      "start_seconds": 234.2902,
+      "duration_seconds": 6.6971
+    },
+    {
+      "id": "044",
+      "chapter": "III. THE PHONEY WAR",
+      "style": "MAP",
+      "headline": "",
+      "text": "At first, the German plan for the West looked a lot like the plan of 1914: a big push through central Belgium.",
+      "start_seconds": 240.9873,
+      "duration_seconds": 7.3914
+    },
+    {
+      "id": "045",
+      "chapter": "III. THE PHONEY WAR",
+      "style": "MAP",
+      "headline": "",
+      "text": "In January 1940, a German aircraft carrying parts of that plan crash-landed in Belgium.",
+      "start_seconds": 248.3787,
+      "duration_seconds": 6.4294
+    },
+    {
+      "id": "046",
+      "chapter": "III. THE PHONEY WAR",
+      "style": "MAP",
+      "headline": "",
+      "text": "The Allies learned what Germany seemed to be preparing.",
+      "start_seconds": 254.8082,
+      "duration_seconds": 3.3725
+    },
+    {
+      "id": "047",
+      "chapter": "III. THE PHONEY WAR",
+      "style": "MAP",
+      "headline": "",
+      "text": "Meanwhile, a German general named Erich von Manstein had been pushing a much riskier idea.",
+      "start_seconds": 258.1806,
+      "duration_seconds": 6.1628
+    },
+    {
+      "id": "048",
+      "chapter": "III. THE PHONEY WAR",
+      "style": "MAP",
+      "headline": "",
+      "text": "Instead of making Belgium the main attack, he wanted the heaviest blow to come through the Ardennes.",
+      "start_seconds": 264.3435,
+      "duration_seconds": 5.7896
+    },
+    {
+      "id": "049",
+      "chapter": "III. THE PHONEY WAR",
+      "style": "MAP",
+      "headline": "",
+      "text": "Hitler liked the idea, and the plan was changed.",
+      "start_seconds": 270.1331,
+      "duration_seconds": 3.5058
+    },
+    {
+      "id": "050",
+      "chapter": "III. THE PHONEY WAR",
+      "style": "MAP",
+      "headline": "",
+      "text": "The attack in the north would still be loud and dramatic, but it would be bait.",
+      "start_seconds": 273.6388,
+      "duration_seconds": 4.4677
+    },
+    {
+      "id": "051",
+      "chapter": "III. THE PHONEY WAR",
+      "style": "MAP",
+      "headline": "",
+      "text": "The real knife would come through the forest.",
+      "start_seconds": 278.1066,
+      "duration_seconds": 2.7982
+    },
+    {
+      "id": "x06",
+      "chapter": "III. THE PHONEY WAR",
+      "style": "MAP",
+      "headline": "",
+      "text": "It was a dangerous gamble.",
+      "start_seconds": 280.9047,
+      "duration_seconds": 2.1172
+    },
+    {
+      "id": "x07",
+      "chapter": "III. THE PHONEY WAR",
+      "style": "MAP",
+      "headline": "",
+      "text": "If the Allies spotted the tanks in the narrow forest roads, the German armour could be trapped and destroyed before it ever reached open country.",
+      "start_seconds": 283.0219,
+      "duration_seconds": 7.8446
+    },
+    {
+      "id": "x08",
+      "chapter": "III. THE PHONEY WAR",
+      "style": "MAP",
+      "headline": "",
+      "text": "Several German generals thought the plan was reckless.",
+      "start_seconds": 290.8666,
+      "duration_seconds": 3.5724
+    },
+    {
+      "id": "052",
+      "chapter": "IV. THE TRAP OPENS",
+      "style": "MAP",
+      "headline": "",
+      "text": "On the tenth of May 1940, the offensive began.",
+      "start_seconds": 294.439,
+      "duration_seconds": 3.9068
+    },
+    {
+      "id": "053",
+      "chapter": "IV. THE TRAP OPENS",
+      "style": "MAP",
+      "headline": "",
+      "text": "German aircraft struck airfields, and paratroopers dropped into the Netherlands.",
+      "start_seconds": 298.3457,
+      "duration_seconds": 5.162
+    },
+    {
+      "id": "054",
+      "chapter": "IV. THE TRAP OPENS",
+      "style": "MAP",
+      "headline": "",
+      "text": "In Belgium, a small force of glider troops landed on top of Fort Eben-Emael, one of the strongest forts in Europe.",
+      "start_seconds": 303.5077,
+      "duration_seconds": 7.2181
+    },
+    {
+      "id": "055",
+      "chapter": "IV. THE TRAP OPENS",
+      "style": "MAP",
+      "headline": "",
+      "text": "Within about a day, the fort had fallen.",
+      "start_seconds": 310.7258,
+      "duration_seconds": 3.0259
+    },
+    {
+      "id": "x09",
+      "chapter": "IV. THE TRAP OPENS",
+      "style": "MAP",
+      "headline": "",
+      "text": "The Netherlands held out for only five days.",
+      "start_seconds": 313.7517,
+      "duration_seconds": 3.1725
+    },
+    {
+      "id": "x10",
+      "chapter": "IV. THE TRAP OPENS",
+      "style": "MAP",
+      "headline": "",
+      "text": "After the German bombing of Rotterdam on the fourteenth of May, the Dutch army surrendered.",
+      "start_seconds": 316.9242,
+      "duration_seconds": 5.4153
+    },
+    {
+      "id": "056",
+      "chapter": "IV. THE TRAP OPENS",
+      "style": "MAP",
+      "headline": "",
+      "text": "To the Allies, this looked exactly like the attack they had expected.",
+      "start_seconds": 322.3395,
+      "duration_seconds": 4.28
+    },
+    {
+      "id": "057",
+      "chapter": "IV. THE TRAP OPENS",
+      "style": "MAP",
+      "headline": "",
+      "text": "So they followed their plan.",
+      "start_seconds": 326.6195,
+      "duration_seconds": 2.1172
+    },
+    {
+      "id": "058",
+      "chapter": "IV. THE TRAP OPENS",
+      "style": "MAP",
+      "headline": "",
+      "text": "French armies and the British Expeditionary Force moved north into Belgium to take up positions along the River Dyle.",
+      "start_seconds": 328.7367,
+      "duration_seconds": 6.8704
+    },
+    {
+      "id": "059",
+      "chapter": "IV. THE TRAP OPENS",
+      "style": "MAP",
+      "headline": "",
+      "text": "Some of the best and most mobile units in the French army went with them.",
+      "start_seconds": 335.6072,
+      "duration_seconds": 4.2933
+    },
+    {
+      "id": "060",
+      "chapter": "IV. THE TRAP OPENS",
+      "style": "MAP",
+      "headline": "",
+      "text": "They were walking into the trap.",
+      "start_seconds": 339.9005,
+      "duration_seconds": 2.2105
+    },
+    {
+      "id": "061",
+      "chapter": "IV. THE TRAP OPENS",
+      "style": "MAP",
+      "headline": "",
+      "text": "While the Allies faced north, a huge German armoured force was moving through the Ardennes.",
+      "start_seconds": 342.111,
+      "duration_seconds": 5.6419
+    },
+    {
+      "id": "062",
+      "chapter": "IV. THE TRAP OPENS",
+      "style": "MAP",
+      "headline": "",
+      "text": "Columns of tanks, trucks and horse-drawn wagons squeezed through the narrow roads.",
+      "start_seconds": 347.7529,
+      "duration_seconds": 5.3886
+    },
+    {
+      "id": "063",
+      "chapter": "IV. THE TRAP OPENS",
+      "style": "MAP",
+      "headline": "",
+      "text": "The traffic stretched back for many kilometres, and at times it became one of the largest traffic jams in military history.",
+      "start_seconds": 353.1415,
+      "duration_seconds": 7.1237
+    },
+    {
+      "id": "064",
+      "chapter": "IV. THE TRAP OPENS",
+      "style": "MAP",
+      "headline": "",
+      "text": "It was the perfect target for bombers, but the Allied air forces did not strike it hard enough.",
+      "start_seconds": 360.2652,
+      "duration_seconds": 5.7352
+    },
+    {
+      "id": "065",
+      "chapter": "IV. THE TRAP OPENS",
+      "style": "MAP",
+      "headline": "",
+      "text": "French reports about columns in the forest were not taken as seriously as they should have been.",
+      "start_seconds": 366.0004,
+      "duration_seconds": 5.3353
+    },
+    {
+      "id": "066",
+      "chapter": "IV. THE TRAP OPENS",
+      "style": "MAP",
+      "headline": "",
+      "text": "The French expected the Germans to need many days to bring up heavy artillery before crossing the Meuse.",
+      "start_seconds": 371.3356,
+      "duration_seconds": 5.8696
+    },
+    {
+      "id": "067",
+      "chapter": "IV. THE TRAP OPENS",
+      "style": "MAP",
+      "headline": "",
+      "text": "Instead, German tanks reached the river around Sedan on the twelfth of May.",
+      "start_seconds": 377.2052,
+      "duration_seconds": 5.0143
+    },
+    {
+      "id": "068",
+      "chapter": "IV. THE TRAP OPENS",
+      "style": "MAP",
+      "headline": "",
+      "text": "The French defenders there belonged to second-line divisions, made up largely of older reservists.",
+      "start_seconds": 382.2195,
+      "duration_seconds": 5.7896
+    },
+    {
+      "id": "069",
+      "chapter": "IV. THE TRAP OPENS",
+      "style": "MAP",
+      "headline": "",
+      "text": "They were about to face the main German attack.",
+      "start_seconds": 388.0091,
+      "duration_seconds": 2.9714
+    },
+    {
+      "id": "070",
+      "chapter": "V. SEDAN",
+      "style": "MAP",
+      "headline": "",
+      "text": "On the thirteenth of May, the German air force hit Sedan with one of the heaviest air bombardments of the war so far.",
+      "start_seconds": 390.9805,
+      "duration_seconds": 7.0304
+    },
+    {
+      "id": "071",
+      "chapter": "V. SEDAN",
+      "style": "MAP",
+      "headline": "",
+      "text": "Wave after wave of bombers and dive bombers attacked French positions on the riverbank.",
+      "start_seconds": 398.0109,
+      "duration_seconds": 5.0143
+    },
+    {
+      "id": "072",
+      "chapter": "V. SEDAN",
+      "style": "MAP",
+      "headline": "",
+      "text": "The Stuka dive bombers had sirens that screamed as they dived.",
+      "start_seconds": 403.0252,
+      "duration_seconds": 4.2
+    },
+    {
+      "id": "073",
+      "chapter": "V. SEDAN",
+      "style": "MAP",
+      "headline": "",
+      "text": "Many French bunkers survived, but the noise and shock broke the nerves of many defenders.",
+      "start_seconds": 407.2252,
+      "duration_seconds": 5.5219
+    },
+    {
+      "id": "074",
+      "chapter": "V. SEDAN",
+      "style": "MAP",
+      "headline": "",
+      "text": "Communications were cut, and artillery crews were pinned down.",
+      "start_seconds": 412.7471,
+      "duration_seconds": 4.2267
+    },
+    {
+      "id": "075",
+      "chapter": "V. SEDAN",
+      "style": "MAP",
+      "headline": "",
+      "text": "Under that cover, German infantry crossed the Meuse in rubber boats.",
+      "start_seconds": 416.9738,
+      "duration_seconds": 4.3067
+    },
+    {
+      "id": "076",
+      "chapter": "V. SEDAN",
+      "style": "MAP",
+      "headline": "",
+      "text": "They climbed the heights above the river and opened a gap in the French line.",
+      "start_seconds": 421.2804,
+      "duration_seconds": 4.1734
+    },
+    {
+      "id": "077",
+      "chapter": "V. SEDAN",
+      "style": "MAP",
+      "headline": "",
+      "text": "Engineers then built bridges so that tanks could follow.",
+      "start_seconds": 425.4538,
+      "duration_seconds": 3.3991
+    },
+    {
+      "id": "078",
+      "chapter": "V. SEDAN",
+      "style": "MAP",
+      "headline": "",
+      "text": "Further north, at Dinant, troops under Erwin Rommel had also forced a crossing.",
+      "start_seconds": 428.8529,
+      "duration_seconds": 5.2686
+    },
+    {
+      "id": "x11",
+      "chapter": "V. SEDAN",
+      "style": "MAP",
+      "headline": "",
+      "text": "Rommel's division moved so fast, and so far ahead of its own reports, that it became known as the ghost division.",
+      "start_seconds": 434.1215,
+      "duration_seconds": 7.0571
+    },
+    {
+      "id": "079",
+      "chapter": "V. SEDAN",
+      "style": "MAP",
+      "headline": "",
+      "text": "On the night of the thirteenth, a false rumour spread that German tanks were already across.",
+      "start_seconds": 441.1786,
+      "duration_seconds": 5.4153
+    },
+    {
+      "id": "080",
+      "chapter": "V. SEDAN",
+      "style": "MAP",
+      "headline": "",
+      "text": "Parts of the French defence collapsed in panic.",
+      "start_seconds": 446.5938,
+      "duration_seconds": 3.1725
+    },
+    {
+      "id": "081",
+      "chapter": "V. SEDAN",
+      "style": "MAP",
+      "headline": "",
+      "text": "Over the next days, French counterattacks were launched, but they arrived late and in pieces.",
+      "start_seconds": 449.7663,
+      "duration_seconds": 5.8163
+    },
+    {
+      "id": "082",
+      "chapter": "V. SEDAN",
+      "style": "MAP",
+      "headline": "",
+      "text": "Allied bombers attacked the bridges at Sedan, but they suffered heavy losses and failed to destroy them.",
+      "start_seconds": 455.5826,
+      "duration_seconds": 5.7218
+    },
+    {
+      "id": "083",
+      "chapter": "V. SEDAN",
+      "style": "MAP",
+      "headline": "",
+      "text": "By the fifteenth of May, the Meuse front had broken.",
+      "start_seconds": 461.3045,
+      "duration_seconds": 3.5457
+    },
+    {
+      "id": "084",
+      "chapter": "V. SEDAN",
+      "style": "MAP",
+      "headline": "",
+      "text": "That morning, the French prime minister, Paul Reynaud, telephoned Winston Churchill.",
+      "start_seconds": 464.8502,
+      "duration_seconds": 5.8563
+    },
+    {
+      "id": "085",
+      "chapter": "V. SEDAN",
+      "style": "MAP",
+      "headline": "",
+      "text": "He said: we have been defeated, we are beaten, we have lost the battle.",
+      "start_seconds": 470.7065,
+      "duration_seconds": 4.841
+    },
+    {
+      "id": "086",
+      "chapter": "VI. RACE TO THE SEA",
+      "style": "MAP",
+      "headline": "",
+      "text": "Once across the Meuse, the German tanks did something the French did not expect.",
+      "start_seconds": 475.5474,
+      "duration_seconds": 4.881
+    },
+    {
+      "id": "087",
+      "chapter": "VI. RACE TO THE SEA",
+      "style": "MAP",
+      "headline": "",
+      "text": "They did not turn south towards Paris.",
+      "start_seconds": 480.4284,
+      "duration_seconds": 2.8781
+    },
+    {
+      "id": "088",
+      "chapter": "VI. RACE TO THE SEA",
+      "style": "MAP",
+      "headline": "",
+      "text": "They turned west, racing towards the English Channel.",
+      "start_seconds": 483.3065,
+      "duration_seconds": 3.5324
+    },
+    {
+      "id": "089",
+      "chapter": "VI. RACE TO THE SEA",
+      "style": "MAP",
+      "headline": "",
+      "text": "The panzers moved so fast that even German senior commanders became nervous.",
+      "start_seconds": 486.8389,
+      "duration_seconds": 5.0009
+    },
+    {
+      "id": "090",
+      "chapter": "VI. RACE TO THE SEA",
+      "style": "MAP",
+      "headline": "",
+      "text": "At times, they ordered the tanks to stop and wait for infantry to protect their flanks.",
+      "start_seconds": 491.8398,
+      "duration_seconds": 5.3619
+    },
+    {
+      "id": "091",
+      "chapter": "VI. RACE TO THE SEA",
+      "style": "MAP",
+      "headline": "",
+      "text": "Generals like Heinz Guderian pushed the limits of those orders and kept moving.",
+      "start_seconds": 497.2018,
+      "duration_seconds": 5.0542
+    },
+    {
+      "id": "092",
+      "chapter": "VI. RACE TO THE SEA",
+      "style": "MAP",
+      "headline": "",
+      "text": "On the sixteenth of May, Churchill flew to Paris.",
+      "start_seconds": 502.256,
+      "duration_seconds": 3.7201
+    },
+    {
+      "id": "093",
+      "chapter": "VI. RACE TO THE SEA",
+      "style": "MAP",
+      "headline": "",
+      "text": "He asked the French commander, General Maurice Gamelin, where the strategic reserve was.",
+      "start_seconds": 505.9762,
+      "duration_seconds": 5.7085
+    },
+    {
+      "id": "094",
+      "chapter": "VI. RACE TO THE SEA",
+      "style": "MAP",
+      "headline": "",
+      "text": "Gamelin's answer was one word: aucune.",
+      "start_seconds": 511.6847,
+      "duration_seconds": 3.3191
+    },
+    {
+      "id": "095",
+      "chapter": "VI. RACE TO THE SEA",
+      "style": "MAP",
+      "headline": "",
+      "text": "None.",
+      "start_seconds": 515.0038,
+      "duration_seconds": 1.1297
+    },
+    {
+      "id": "096",
+      "chapter": "VI. RACE TO THE SEA",
+      "style": "MAP",
+      "headline": "",
+      "text": "There was no large reserve ready to throw into the gap.",
+      "start_seconds": 516.1335,
+      "duration_seconds": 3.4258
+    },
+    {
+      "id": "097",
+      "chapter": "VI. RACE TO THE SEA",
+      "style": "MAP",
+      "headline": "",
+      "text": "Outside, officials at the French foreign ministry were burning documents in the garden.",
+      "start_seconds": 519.5593,
+      "duration_seconds": 5.1887
+    },
+    {
+      "id": "098",
+      "chapter": "VI. RACE TO THE SEA",
+      "style": "MAP",
+      "headline": "",
+      "text": "A French colonel named Charles de Gaulle led an armoured division against the German flank near Montcornet.",
+      "start_seconds": 524.748,
+      "duration_seconds": 5.9896
+    },
+    {
+      "id": "099",
+      "chapter": "VI. RACE TO THE SEA",
+      "style": "MAP",
+      "headline": "",
+      "text": "His attacks showed what French tanks could do, but they were too small and came without enough support.",
+      "start_seconds": 530.7375,
+      "duration_seconds": 5.9362
+    },
+    {
+      "id": "100",
+      "chapter": "VI. RACE TO THE SEA",
+      "style": "MAP",
+      "headline": "",
+      "text": "On the nineteenth of May, Gamelin was replaced by General Maxime Weygand.",
+      "start_seconds": 536.6737,
+      "duration_seconds": 5.0409
+    },
+    {
+      "id": "101",
+      "chapter": "VI. RACE TO THE SEA",
+      "style": "MAP",
+      "headline": "",
+      "text": "It was too late.",
+      "start_seconds": 541.7147,
+      "duration_seconds": 1.7307
+    },
+    {
+      "id": "102",
+      "chapter": "VI. RACE TO THE SEA",
+      "style": "MAP",
+      "headline": "",
+      "text": "On the twentieth of May, German tanks reached the sea near Abbeville.",
+      "start_seconds": 543.4453,
+      "duration_seconds": 4.3733
+    },
+    {
+      "id": "103",
+      "chapter": "VI. RACE TO THE SEA",
+      "style": "MAP",
+      "headline": "",
+      "text": "The Allied armies in Belgium were now cut off from the rest of France.",
+      "start_seconds": 547.8186,
+      "duration_seconds": 4.24
+    },
+    {
+      "id": "104",
+      "chapter": "VI. RACE TO THE SEA",
+      "style": "MAP",
+      "headline": "",
+      "text": "The German corridor looked like a cut across the map, and it would later be called the sickle cut.",
+      "start_seconds": 552.0586,
+      "duration_seconds": 5.3886
+    },
+    {
+      "id": "105",
+      "chapter": "VI. RACE TO THE SEA",
+      "style": "MAP",
+      "headline": "",
+      "text": "On the twenty-first of May, British tanks counterattacked near Arras.",
+      "start_seconds": 557.4472,
+      "duration_seconds": 4.601
+    },
+    {
+      "id": "106",
+      "chapter": "VI. RACE TO THE SEA",
+      "style": "MAP",
+      "headline": "",
+      "text": "The attack surprised Rommel's division and caused real alarm.",
+      "start_seconds": 562.0483,
+      "duration_seconds": 3.9201
+    },
+    {
+      "id": "107",
+      "chapter": "VI. RACE TO THE SEA",
+      "style": "MAP",
+      "headline": "",
+      "text": "But it was a local blow, and it could not close the corridor.",
+      "start_seconds": 565.9683,
+      "duration_seconds": 3.7335
+    },
+    {
+      "id": "x12",
+      "chapter": "VI. RACE TO THE SEA",
+      "style": "MAP",
+      "headline": "",
+      "text": "Weygand tried to organise a counterattack from north and south to cut through the German corridor.",
+      "start_seconds": 569.7018,
+      "duration_seconds": 5.7352
+    },
+    {
+      "id": "x13",
+      "chapter": "VI. RACE TO THE SEA",
+      "style": "MAP",
+      "headline": "",
+      "text": "But the armies needed for it were exhausted, short of supplies, and could barely talk to each other.",
+      "start_seconds": 575.437,
+      "duration_seconds": 5.8696
+    },
+    {
+      "id": "108",
+      "chapter": "VI. RACE TO THE SEA",
+      "style": "MAP",
+      "headline": "",
+      "text": "The trapped armies were pushed back towards the coast.",
+      "start_seconds": 581.3066,
+      "duration_seconds": 3.4258
+    },
+    {
+      "id": "109",
+      "chapter": "VI. RACE TO THE SEA",
+      "style": "MAP",
+      "headline": "",
+      "text": "Only one major port was still open to them: Dunkirk.",
+      "start_seconds": 584.7324,
+      "duration_seconds": 3.8801
+    },
+    {
+      "id": "110",
+      "chapter": "VII. DUNKIRK",
+      "style": "MAP",
+      "headline": "",
+      "text": "On the twenty-fourth of May, the German tanks were ordered to halt short of Dunkirk.",
+      "start_seconds": 588.6125,
+      "duration_seconds": 4.9343
+    },
+    {
+      "id": "111",
+      "chapter": "VII. DUNKIRK",
+      "style": "MAP",
+      "headline": "",
+      "text": "The decision came from senior commanders and was confirmed by Hitler.",
+      "start_seconds": 593.5467,
+      "duration_seconds": 4.3733
+    },
+    {
+      "id": "112",
+      "chapter": "VII. DUNKIRK",
+      "style": "MAP",
+      "headline": "",
+      "text": "The tanks needed repairs, and the German leadership expected the air force to finish the job.",
+      "start_seconds": 597.92,
+      "duration_seconds": 5.8029
+    },
+    {
+      "id": "113",
+      "chapter": "VII. DUNKIRK",
+      "style": "MAP",
+      "headline": "",
+      "text": "The halt lasted about three days.",
+      "start_seconds": 603.723,
+      "duration_seconds": 2.5982
+    },
+    {
+      "id": "114",
+      "chapter": "VII. DUNKIRK",
+      "style": "MAP",
+      "headline": "",
+      "text": "It gave the Allies precious time to strengthen the defences around Dunkirk.",
+      "start_seconds": 606.3212,
+      "duration_seconds": 4.641
+    },
+    {
+      "id": "115",
+      "chapter": "VII. DUNKIRK",
+      "style": "MAP",
+      "headline": "",
+      "text": "On the twenty-sixth of May, Britain launched Operation Dynamo, the evacuation from Dunkirk.",
+      "start_seconds": 610.9622,
+      "duration_seconds": 6.2028
+    },
+    {
+      "id": "116",
+      "chapter": "VII. DUNKIRK",
+      "style": "MAP",
+      "headline": "",
+      "text": "At first, British planners hoped to rescue perhaps forty-five thousand men.",
+      "start_seconds": 617.165,
+      "duration_seconds": 5.202
+    },
+    {
+      "id": "117",
+      "chapter": "VII. DUNKIRK",
+      "style": "MAP",
+      "headline": "",
+      "text": "Warships, ferries and merchant ships sailed back and forth across the Channel under air attack.",
+      "start_seconds": 622.367,
+      "duration_seconds": 6.0295
+    },
+    {
+      "id": "118",
+      "chapter": "VII. DUNKIRK",
+      "style": "MAP",
+      "headline": "",
+      "text": "Smaller civilian boats, later called the little ships, helped carry men from the beaches to larger vessels.",
+      "start_seconds": 628.3966,
+      "duration_seconds": 6.7371
+    },
+    {
+      "id": "x14",
+      "chapter": "VII. DUNKIRK",
+      "style": "MAP",
+      "headline": "",
+      "text": "Soldiers waited for hours in long lines on the open sand, under attack from German aircraft.",
+      "start_seconds": 635.1337,
+      "duration_seconds": 5.9229
+    },
+    {
+      "id": "x15",
+      "chapter": "VII. DUNKIRK",
+      "style": "MAP",
+      "headline": "",
+      "text": "Others walked out along the long breakwater at Dunkirk harbour, where most of the men were actually taken off.",
+      "start_seconds": 641.0566,
+      "duration_seconds": 6.4161
+    },
+    {
+      "id": "x16",
+      "chapter": "VII. DUNKIRK",
+      "style": "MAP",
+      "headline": "",
+      "text": "Above the beaches, the Royal Air Force fought to keep the German bombers away, although many soldiers on the ground never saw them.",
+      "start_seconds": 647.4727,
+      "duration_seconds": 7.5114
+    },
+    {
+      "id": "119",
+      "chapter": "VII. DUNKIRK",
+      "style": "MAP",
+      "headline": "",
+      "text": "On the twenty-eighth of May, Belgium surrendered, which left the Allied flank even more exposed.",
+      "start_seconds": 654.9841,
+      "duration_seconds": 6.0429
+    },
+    {
+      "id": "120",
+      "chapter": "VII. DUNKIRK",
+      "style": "MAP",
+      "headline": "",
+      "text": "French troops fought a rearguard battle around the town to hold the Germans back.",
+      "start_seconds": 661.027,
+      "duration_seconds": 4.6677
+    },
+    {
+      "id": "121",
+      "chapter": "VII. DUNKIRK",
+      "style": "MAP",
+      "headline": "",
+      "text": "By the fourth of June, more than three hundred and thirty-eight thousand Allied soldiers had been evacuated.",
+      "start_seconds": 665.6946,
+      "duration_seconds": 5.9496
+    },
+    {
+      "id": "122",
+      "chapter": "VII. DUNKIRK",
+      "style": "MAP",
+      "headline": "",
+      "text": "Around a third of them were French.",
+      "start_seconds": 671.6442,
+      "duration_seconds": 2.4516
+    },
+    {
+      "id": "123",
+      "chapter": "VII. DUNKIRK",
+      "style": "MAP",
+      "headline": "",
+      "text": "It was a remarkable rescue, but almost all of the heavy equipment was left behind.",
+      "start_seconds": 674.0958,
+      "duration_seconds": 5.2686
+    },
+    {
+      "id": "124",
+      "chapter": "VII. DUNKIRK",
+      "style": "MAP",
+      "headline": "",
+      "text": "Churchill warned that wars are not won by evacuations.",
+      "start_seconds": 679.3644,
+      "duration_seconds": 3.9601
+    },
+    {
+      "id": "125",
+      "chapter": "VIII. THE FALL OF PARIS",
+      "style": "MAP",
+      "headline": "",
+      "text": "France still had an army, but it had lost many of its best divisions in the north.",
+      "start_seconds": 683.3245,
+      "duration_seconds": 4.9343
+    },
+    {
+      "id": "126",
+      "chapter": "VIII. THE FALL OF PARIS",
+      "style": "MAP",
+      "headline": "",
+      "text": "On the fifth of June, Germany launched the second phase of the campaign, against the new French line along the Somme and the Aisne.",
+      "start_seconds": 688.2588,
+      "duration_seconds": 7.4714
+    },
+    {
+      "id": "127",
+      "chapter": "VIII. THE FALL OF PARIS",
+      "style": "MAP",
+      "headline": "",
+      "text": "Some French units fought very hard and slowed the Germans for several days.",
+      "start_seconds": 695.7302,
+      "duration_seconds": 4.7876
+    },
+    {
+      "id": "128",
+      "chapter": "VIII. THE FALL OF PARIS",
+      "style": "MAP",
+      "headline": "",
+      "text": "But the line was too thin, and once it broke, the German armour poured south.",
+      "start_seconds": 700.5178,
+      "duration_seconds": 5.2286
+    },
+    {
+      "id": "129",
+      "chapter": "VIII. THE FALL OF PARIS",
+      "style": "MAP",
+      "headline": "",
+      "text": "On the tenth of June, the French government left Paris, and Italy declared war on France and Britain.",
+      "start_seconds": 705.7464,
+      "duration_seconds": 6.2828
+    },
+    {
+      "id": "130",
+      "chapter": "VIII. THE FALL OF PARIS",
+      "style": "MAP",
+      "headline": "",
+      "text": "On the fourteenth of June, German troops entered Paris, which had been declared an open city.",
+      "start_seconds": 712.0292,
+      "duration_seconds": 5.6152
+    },
+    {
+      "id": "131",
+      "chapter": "VIII. THE FALL OF PARIS",
+      "style": "MAP",
+      "headline": "",
+      "text": "Millions of civilians had already fled south, filling the roads with cars, carts and people on foot.",
+      "start_seconds": 717.6445,
+      "duration_seconds": 6.4972
+    },
+    {
+      "id": "x17",
+      "chapter": "VIII. THE FALL OF PARIS",
+      "style": "MAP",
+      "headline": "",
+      "text": "Their flight blocked the roads that the army needed, and German aircraft sometimes attacked the columns.",
+      "start_seconds": 724.1417,
+      "duration_seconds": 6.0562
+    },
+    {
+      "id": "132",
+      "chapter": "VIII. THE FALL OF PARIS",
+      "style": "MAP",
+      "headline": "",
+      "text": "On the sixteenth of June, Reynaud resigned.",
+      "start_seconds": 730.1979,
+      "duration_seconds": 3.3991
+    },
+    {
+      "id": "133",
+      "chapter": "VIII. THE FALL OF PARIS",
+      "style": "MAP",
+      "headline": "",
+      "text": "He was replaced by Marshal Philippe Pétain, the hero of the First World War.",
+      "start_seconds": 733.597,
+      "duration_seconds": 4.9743
+    },
+    {
+      "id": "134",
+      "chapter": "VIII. THE FALL OF PARIS",
+      "style": "MAP",
+      "headline": "",
+      "text": "Pétain believed the battle was lost and asked Germany for terms.",
+      "start_seconds": 738.5712,
+      "duration_seconds": 4.1867
+    },
+    {
+      "id": "135",
+      "chapter": "VIII. THE FALL OF PARIS",
+      "style": "MAP",
+      "headline": "",
+      "text": "In London, Charles de Gaulle spoke on BBC radio and called on the French to keep fighting.",
+      "start_seconds": 742.7579,
+      "duration_seconds": 5.9229
+    },
+    {
+      "id": "136",
+      "chapter": "VIII. THE FALL OF PARIS",
+      "style": "MAP",
+      "headline": "",
+      "text": "Hitler chose a very symbolic place for the armistice.",
+      "start_seconds": 748.6808,
+      "duration_seconds": 3.4258
+    },
+    {
+      "id": "137",
+      "chapter": "VIII. THE FALL OF PARIS",
+      "style": "MAP",
+      "headline": "",
+      "text": "It was signed on the twenty-second of June in the forest of Compiègne, in the same railway carriage where Germany had signed the armistice of 1918.",
+      "start_seconds": 752.1066,
+      "duration_seconds": 8.6067
+    },
+    {
+      "id": "138",
+      "chapter": "VIII. THE FALL OF PARIS",
+      "style": "MAP",
+      "headline": "",
+      "text": "Germany occupied the north and the Atlantic coast.",
+      "start_seconds": 760.7132,
+      "duration_seconds": 3.4524
+    },
+    {
+      "id": "139",
+      "chapter": "VIII. THE FALL OF PARIS",
+      "style": "MAP",
+      "headline": "",
+      "text": "A French government based in Vichy ran the south and worked with the occupiers.",
+      "start_seconds": 764.1657,
+      "duration_seconds": 4.6677
+    },
+    {
+      "id": "140",
+      "chapter": "VIII. THE FALL OF PARIS",
+      "style": "MAP",
+      "headline": "",
+      "text": "Around one point eight million French soldiers became prisoners of war.",
+      "start_seconds": 768.8334,
+      "duration_seconds": 4.4411
+    },
+    {
+      "id": "x18",
+      "chapter": "VIII. THE FALL OF PARIS",
+      "style": "MAP",
+      "headline": "",
+      "text": "Most of them would spend the next five years in camps in Germany.",
+      "start_seconds": 773.2744,
+      "duration_seconds": 3.9734
+    },
+    {
+      "id": "x19",
+      "chapter": "VIII. THE FALL OF PARIS",
+      "style": "MAP",
+      "headline": "",
+      "text": "For many French people, the shock of 1940 was even greater than the occupation itself.",
+      "start_seconds": 777.2478,
+      "duration_seconds": 5.9496
+    },
+    {
+      "id": "x20",
+      "chapter": "VIII. THE FALL OF PARIS",
+      "style": "MAP",
+      "headline": "",
+      "text": "The country that had held for four years in the First World War had collapsed in six weeks.",
+      "start_seconds": 783.1974,
+      "duration_seconds": 5.3886
+    },
+    {
+      "id": "141",
+      "chapter": "IX. WHY FRANCE FELL",
+      "style": "MAP",
+      "headline": "",
+      "text": "So why did France fall so quickly?",
+      "start_seconds": 788.586,
+      "duration_seconds": 2.6782
+    },
+    {
+      "id": "142",
+      "chapter": "IX. WHY FRANCE FELL",
+      "style": "MAP",
+      "headline": "",
+      "text": "It was not simply because Germany had more soldiers or better tanks.",
+      "start_seconds": 791.2642,
+      "duration_seconds": 4.2533
+    },
+    {
+      "id": "143",
+      "chapter": "IX. WHY FRANCE FELL",
+      "style": "MAP",
+      "headline": "",
+      "text": "In numbers of men and tanks, the two sides were roughly comparable, and the Allies had more tanks.",
+      "start_seconds": 795.5175,
+      "duration_seconds": 6.3761
+    },
+    {
+      "id": "144",
+      "chapter": "IX. WHY FRANCE FELL",
+      "style": "MAP",
+      "headline": "",
+      "text": "The difference was in how those forces were used.",
+      "start_seconds": 801.8936,
+      "duration_seconds": 3.1725
+    },
+    {
+      "id": "x21",
+      "chapter": "IX. WHY FRANCE FELL",
+      "style": "MAP",
+      "headline": "",
+      "text": "Many French soldiers fought bravely, and some units inflicted heavy losses on the Germans.",
+      "start_seconds": 805.0662,
+      "duration_seconds": 5.6819
+    },
+    {
+      "id": "x22",
+      "chapter": "IX. WHY FRANCE FELL",
+      "style": "MAP",
+      "headline": "",
+      "text": "The defeat was not a story of cowardice, but of a system that could not react in time.",
+      "start_seconds": 810.748,
+      "duration_seconds": 5.4286
+    },
+    {
+      "id": "145",
+      "chapter": "IX. WHY FRANCE FELL",
+      "style": "MAP",
+      "headline": "",
+      "text": "France planned for a slow, methodical war like the last one.",
+      "start_seconds": 816.1766,
+      "duration_seconds": 4.2667
+    },
+    {
+      "id": "146",
+      "chapter": "IX. WHY FRANCE FELL",
+      "style": "MAP",
+      "headline": "",
+      "text": "Germany concentrated its strongest forces at one point and moved faster than the French command could react.",
+      "start_seconds": 820.4433,
+      "duration_seconds": 6.5905
+    },
+    {
+      "id": "147",
+      "chapter": "IX. WHY FRANCE FELL",
+      "style": "MAP",
+      "headline": "",
+      "text": "The French high command sent its best forces into Belgium and left a weak spot behind them.",
+      "start_seconds": 827.0338,
+      "duration_seconds": 5.5752
+    },
+    {
+      "id": "148",
+      "chapter": "IX. WHY FRANCE FELL",
+      "style": "MAP",
+      "headline": "",
+      "text": "Its communications were too slow, and its reserves were not where they were needed.",
+      "start_seconds": 832.609,
+      "duration_seconds": 5.0009
+    },
+    {
+      "id": "149",
+      "chapter": "IX. WHY FRANCE FELL",
+      "style": "MAP",
+      "headline": "",
+      "text": "Once the front broke at Sedan, every French decision arrived a day or two too late.",
+      "start_seconds": 837.6099,
+      "duration_seconds": 5.6019
+    },
+    {
+      "id": "150",
+      "chapter": "IX. WHY FRANCE FELL",
+      "style": "MAP",
+      "headline": "",
+      "text": "Luck mattered too.",
+      "start_seconds": 843.2118,
+      "duration_seconds": 1.7573
+    },
+    {
+      "id": "151",
+      "chapter": "IX. WHY FRANCE FELL",
+      "style": "MAP",
+      "headline": "",
+      "text": "The German plan was a gamble, and it could have gone very differently if the Allies had struck the traffic jams in the Ardennes or the bridges at Sedan in time.",
+      "start_seconds": 844.9691,
+      "duration_seconds": 8.7399
+    },
+    {
+      "id": "152",
+      "chapter": "IX. WHY FRANCE FELL",
+      "style": "MAP",
+      "headline": "",
+      "text": "But the Germans moved fast enough to turn a gamble into a victory.",
+      "start_seconds": 853.7091,
+      "duration_seconds": 3.9734
+    },
+    {
+      "id": "153",
+      "chapter": "IX. WHY FRANCE FELL",
+      "style": "MAP",
+      "headline": "",
+      "text": "The fall of France changed the whole war.",
+      "start_seconds": 857.6825,
+      "duration_seconds": 2.6915
+    },
+    {
+      "id": "154",
+      "chapter": "IX. WHY FRANCE FELL",
+      "style": "MAP",
+      "headline": "",
+      "text": "Britain was left alone in the West, and Germany controlled much of Western Europe.",
+      "start_seconds": 860.374,
+      "duration_seconds": 5.0409
+    },
+    {
+      "id": "155",
+      "chapter": "IX. WHY FRANCE FELL",
+      "style": "MAP",
+      "headline": "",
+      "text": "It would take four more years, and the landings in Normandy, for the Allies to come back.",
+      "start_seconds": 865.4149,
+      "duration_seconds": 5.3886
+    },
+    {
+      "id": "156",
+      "chapter": "IX. WHY FRANCE FELL",
+      "style": "MAP",
+      "headline": "",
+      "text": "So here is the question.",
+      "start_seconds": 870.8035,
+      "duration_seconds": 1.9973
+    },
+    {
+      "id": "157",
+      "chapter": "IX. WHY FRANCE FELL",
+      "style": "MAP",
+      "headline": "",
+      "text": "Was France beaten by a better army, or by a better plan and its own mistakes?",
+      "start_seconds": 872.8008,
+      "duration_seconds": 5.1076
+    },
+    {
+      "id": "158",
+      "chapter": "IX. WHY FRANCE FELL",
+      "style": "MAP",
+      "headline": "",
+      "text": "Tell me what you think in the comments.",
+      "start_seconds": 877.9083,
+      "duration_seconds": 2.2916
+    }
+  ],
+  "production_voice": {
+    "synth": "Scripts/voz.py",
+    "voice": "en-GB-RyanNeural",
+    "rate": "+4%",
+    "post_atempo": 0.9002340909090909,
+    "note": "Ryan, tono preservado; ritmo final aproximado 145 palabras/min con pausas."
+  }
+}
