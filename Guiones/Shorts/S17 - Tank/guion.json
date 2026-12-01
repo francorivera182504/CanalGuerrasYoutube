@@ -1,0 +1,90 @@
+{
+    "title":  "You\u0027re a Tank. But Literally.",
+    "voice":  "en-GB-RyanNeural",
+    "scenes":  [
+                   {
+                       "id":  "001",
+                       "chapter":  "S. SHORT",
+                       "style":  "MAP",
+                       "headline":  "",
+                       "text":  "You\u0027re a tank. But literally: twenty-eight tons of steel crawling through the mud."
+                   },
+                   {
+                       "id":  "002",
+                       "chapter":  "S. SHORT",
+                       "style":  "MAP",
+                       "headline":  "",
+                       "text":  "Your story began in 1915 in Lincoln, England. Even your name was a cover."
+                   },
+                   {
+                       "id":  "003",
+                       "chapter":  "S. SHORT",
+                       "style":  "MAP",
+                       "headline":  "",
+                       "text":  "To keep you secret, the cover story called you a water tank."
+                   },
+                   {
+                       "id":  "004",
+                       "chapter":  "S. SHORT",
+                       "style":  "MAP",
+                       "headline":  "",
+                       "text":  "The name stuck."
+                   },
+                   {
+                       "id":  "005",
+                       "chapter":  "S. SHORT",
+                       "style":  "MAP",
+                       "headline":  "",
+                       "text":  "In September 1916 you went to war on the Somme. Top speed: six kilometres an hour."
+                   },
+                   {
+                       "id":  "006",
+                       "chapter":  "S. SHORT",
+                       "style":  "MAP",
+                       "headline":  "",
+                       "text":  "Inside you, eight men roasted in heat reaching fifty degrees, breathing engine fumes and gun smoke."
+                   },
+                   {
+                       "id":  "007",
+                       "chapter":  "S. SHORT",
+                       "style":  "MAP",
+                       "headline":  "",
+                       "text":  "Enemy hits could spray hot metal inside. Later crews wore chainmail masks."
+                   },
+                   {
+                       "id":  "008",
+                       "chapter":  "S. SHORT",
+                       "style":  "MAP",
+                       "headline":  "",
+                       "text":  "You even came in two sexes."
+                   },
+                   {
+                       "id":  "009",
+                       "chapter":  "S. SHORT",
+                       "style":  "MAP",
+                       "headline":  "",
+                       "text":  "Males carried cannons. Females carried only machine guns."
+                   },
+                   {
+                       "id":  "010",
+                       "chapter":  "S. SHORT",
+                       "style":  "MAP",
+                       "headline":  "",
+                       "text":  "A year later, hundreds of tanks like you smashed through the German line at Cambrai."
+                   },
+                   {
+                       "id":  "011",
+                       "chapter":  "S. SHORT",
+                       "style":  "MAP",
+                       "headline":  "",
+                       "text":  "So tank isn\u0027t an insult. It\u0027s a compliment."
+                   },
+                   {
+                       "id":  "012",
+                       "chapter":  "S. SHORT",
+                       "style":  "MAP",
+                       "headline":  "",
+                       "text":  "Who\u0027s the tank in your group? Tag them."
+                   }
+               ]
+}
