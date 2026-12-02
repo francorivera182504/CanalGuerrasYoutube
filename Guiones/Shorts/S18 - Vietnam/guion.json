@@ -1,0 +1,90 @@
+{
+    "title":  "You\u0027re an American Soldier in Vietnam",
+    "voice":  "en-GB-RyanNeural",
+    "scenes":  [
+                   {
+                       "id":  "001",
+                       "chapter":  "S. SHORT",
+                       "style":  "MAP",
+                       "headline":  "",
+                       "text":  "You\u0027re an American soldier in Vietnam. You\u0027re twenty-two, with a year ahead of you."
+                   },
+                   {
+                       "id":  "002",
+                       "chapter":  "S. SHORT",
+                       "style":  "MAP",
+                       "headline":  "",
+                       "text":  "It\u0027s 1968. Your ride here? A civilian airliner, with flight attendants."
+                   },
+                   {
+                       "id":  "003",
+                       "chapter":  "S. SHORT",
+                       "style":  "MAP",
+                       "headline":  "",
+                       "text":  "Your Army tour normally lasts one year, and you cross off every day."
+                   },
+                   {
+                       "id":  "004",
+                       "chapter":  "S. SHORT",
+                       "style":  "MAP",
+                       "headline":  "",
+                       "text":  "You haul thirty kilos of gear up jungle hills in sweltering heat."
+                   },
+                   {
+                       "id":  "005",
+                       "chapter":  "S. SHORT",
+                       "style":  "MAP",
+                       "headline":  "",
+                       "text":  "Your M16 has a reputation for jamming, after early failures and a shortage of cleaning kits."
+                   },
+                   {
+                       "id":  "006",
+                       "chapter":  "S. SHORT",
+                       "style":  "MAP",
+                       "headline":  "",
+                       "text":  "Beneath places like Cu Chi, the Viet Cong hide whole rooms in tunnels."
+                   },
+                   {
+                       "id":  "007",
+                       "chapter":  "S. SHORT",
+                       "style":  "MAP",
+                       "headline":  "",
+                       "text":  "A helicopter drops you into the jungle, and sometimes another brings hot food."
+                   },
+                   {
+                       "id":  "008",
+                       "chapter":  "S. SHORT",
+                       "style":  "MAP",
+                       "headline":  "",
+                       "text":  "You open your canned C-rations with a tiny folding opener called the P-38."
+                   },
+                   {
+                       "id":  "009",
+                       "chapter":  "S. SHORT",
+                       "style":  "MAP",
+                       "headline":  "",
+                       "text":  "At night, military radio brings you music from home."
+                   },
+                   {
+                       "id":  "010",
+                       "chapter":  "S. SHORT",
+                       "style":  "MAP",
+                       "headline":  "",
+                       "text":  "About 2.7 million Americans served in Vietnam. Over 58,000 died in the war."
+                   },
+                   {
+                       "id":  "011",
+                       "chapter":  "S. SHORT",
+                       "style":  "MAP",
+                       "headline":  "",
+                       "text":  "And when you fly home, there might be no parade waiting."
+                   },
+                   {
+                       "id":  "012",
+                       "chapter":  "S. SHORT",
+                       "style":  "MAP",
+                       "headline":  "",
+                       "text":  "Could you make it through your year? Tell me in the comments."
+                   }
+               ]
+}
