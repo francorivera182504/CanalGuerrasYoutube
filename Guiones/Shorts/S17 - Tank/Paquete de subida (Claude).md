@@ -29,4 +29,4 @@ Revisar a las 24 h el "se quedaron" (meta ≥63 %) y, en TikTok, compartidos/gua
 Ilustración plana 2D como el viral de la cerda: fondos y tanque-personaje de Codex (cartoon/), animados con build_cartoon.py; etiquetas amarillas que señalan objetos.
 
 ## ESTADO
-Render: Render/Shorts/S17_Tank.mp4 (54 s) · copia S17_upload.mp4 (9,1 MB). Sin subir.
+Render: Render/Shorts/S17_Tank.mp4 (54 s) · copia S17_upload.mp4 (9,1 MB). YouTube: subido el 01-dic, detalles/etiquetas/Inglés RU listos, en Público esperando que Franco presione Publicar. Video relacionado: pendiente. TikTok: NO (Franco pidió solo YouTube).
