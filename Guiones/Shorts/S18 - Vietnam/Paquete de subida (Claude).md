@@ -22,4 +22,4 @@ Mismo estilo que S17 (ilustración plana, personaje recurrente, etiquetas amaril
 Correcciones de Codex en factcheck.md (tour "normally" un año, M16 "reputation", Cu Chi concreto, radio sin "Good morning, Vietnam", "might be no parade").
 
 ## ESTADO
-Render: Render/Shorts/S18_Vietnam.mp4 (~56 s) · copia S18_upload.mp4. Sin subir.
+Render: Render/Shorts/S18_Vietnam.mp4 (~56 s) · copia S18_upload.mp4. YouTube: subido el 01-dic, detalles/15 etiquetas/Inglés RU listos, en Público esperando que Franco presione Publicar. TikTok: no (solo YouTube).
