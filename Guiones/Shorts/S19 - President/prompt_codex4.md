@@ -1,0 +1,12 @@
+Fourth pass on S19. The owner watched v3 and says it looks BUGGY and he does not like it. Fix it yourself end to end, then update ./_codex_report.md. Problems I saw sampling the video at 2 fps:
+1. The puppet president is the SAME front-facing full-body pose pasted into every scene, so it looks like a sticker: same size, same stance, standing in front of things he should be behind/inside (in front of the open briefcase interior in "ATTACK OPTIONS", in front of the limo in "THE BEAST", tiny and floating on the tarmac, inside the limo standing up in "PUBLIC ROADS"). No contact shadows, wrong scale/perspective, no integration with the scene lighting.
+2. Scene cuts produce washed-out/faded frames (whitish half-transparent frames at the start of several scenes, e.g. biscuit and minutes-to-decide). Remove that flash/fade or make it a clean quick cut/whip.
+3. The ending holds a nearly static "TAKE THE JOB?" shot for ~5 s. Tighten the end: hold max ~1.2 s after the last word, then end.
+4. Small tag at the very start of some scenes appears tiny then pops (fine) but tags must never sit on the president's face.
+5. The briefcase hook is the best part, keep it (case on desk at frame 0, lid opens, red button, finger hovers), but make the president there match the scene (behind the desk, leaning over it, not a cut-out standing in front).
+
+DIRECTION (pick what looks best, quality first):
+- Prefer scene-specific president art integrated in each background (like pass 2, varied poses/angles: close-ups, over-the-shoulder, seated in the limo, waving on the airplane stairs, saluting), and animate HIM inside those scenes with masked layers: cut the president out of each scene image as its own layer (and inpaint the background behind him), then animate that layer: breathing scale, head bob, lean, slight rotation, a separate mouth/blink overlay patch if it aligns well, arm gesture swap only when you have a matching arm layer. Add contact shadow and keep the scene's light color.
+- If an animated detail cannot look clean, prefer a clean subtle motion over a buggy big one. No visible seams, no doubled limbs, no floating.
+- Keep captions, voice, script, tags, SFX levels.
+Test frames densely (every 0.5 s) and LOOK at them before rendering; then render, export ../../../Render/Shorts/S19_upload.mp4 under 10 MB and write review_contact_final.jpg (sampled every 0.5 s). Do not commit or upload.

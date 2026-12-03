@@ -113,7 +113,7 @@ def main():
     d = sys.argv[1]
     tl = json.load(open(f"{d}/timeline.json", encoding="utf-8"))
     cfg = json.load(open(f"{d}/sfx.json", encoding="utf-8"))
-    total = tl["total"] + 3.0; N = int(total * SR); bed = np.zeros(N)
+    total = cfg.get("total_duration", tl["total"] + 3.0); N = int(total * SR); bed = np.zeros(N)
     def put(x, t):
         p = max(0, int(t * SR)); bed[p:p + len(x)] += x[: N - p]
     if cfg.get("music"): bed += norm(music(total, cfg.get("bpm", 100)), cfg.get("music_vol", 0.09))[:N]

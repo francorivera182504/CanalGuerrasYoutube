@@ -5,7 +5,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 HERE = os.path.dirname(os.path.abspath(__file__)); C = os.path.join(HERE, 'cartoon')
 W, H, FPS = 1080, 1920, 30
 TL = json.load(open(os.path.join(HERE, 'timeline.json'), encoding='utf-8'))
-SC = {x['id']: (x['start'], x['start'] + x['dur']) for x in TL['timeline']}; TOTAL = TL['total'] + 3.0
+SC = {x['id']: (x['start'], x['start'] + x['dur']) for x in TL['timeline']}; LAST_WORD_END = max(w['e'] for w in TL['words']); TOTAL = math.floor((LAST_WORD_END + 1.2) * FPS) / FPS
 FB = r'C:\Windows\Fonts\ariblk.ttf'
 FONTS = {}
 def font(s):
@@ -45,7 +45,9 @@ def put(can, im, cx, cy): can.alpha_composite(im, (int(cx - im.width / 2), int(c
 def tag(can, s, x, y, age, point=None, size=58):
     """etiqueta amarilla con borde negro (como 'TRUFA' en el viral); aparece con rebote."""
     if age < 0: return
-    k = back(age / .35); f = font(int(size * max(.05, k)))
+    k = back(age / .35)
+    if k < .22: return  # Avoid a one-frame black dash before the readable pop.
+    f = font(int(size * max(.05, k)))
     d = ImageDraw.Draw(can); b = d.textbbox((0, 0), s, font=f); tw, th = b[2] - b[0], b[3] - b[1]; pad = 22 * k
     box = (x - tw / 2 - pad, y - th / 2 - pad * .8, x + tw / 2 + pad, y + th / 2 + pad * .8)
     if point and k > .6:
@@ -111,8 +113,6 @@ def frame(t):
     for s in ORDER:
         if SC[s][0] <= t < SC[s][1]: sid = s; break
     a, b = SC[sid]; can = scene(sid, t - a, b - a); captions(can, t)
-    if t - a < .12 and sid != '001':  # corte con destello corto
-        can = Image.blend(can, Image.new('RGBA', can.size, (255, 255, 255, 255)), .35 * (1 - (t - a) / .12))
     return can.convert('RGB')
 
 if __name__ == '__main__':
@@ -121,7 +121,7 @@ if __name__ == '__main__':
         for v in a[a.index('--frame') + 1:]: frame(float(v)).save(os.path.join(C, f'test_{float(v):05.1f}.jpg'), quality=85)
         sys.exit()
     ev = EVENTS(SC)
-    json.dump({'music': True, 'bpm': 96, 'music_vol': 0.09, 'whoosh_cuts': False, 'events': ev}, open(os.path.join(HERE, 'sfx.json'), 'w'), indent=1)
+    json.dump({'total_duration': TOTAL, 'music': True, 'bpm': 96, 'music_vol': 0.09, 'whoosh_cuts': False, 'events': ev}, open(os.path.join(HERE, 'sfx.json'), 'w'), indent=1)
     if os.path.exists(os.path.join(HERE, 'sfx.wav')): os.remove(os.path.join(HERE, 'sfx.wav'))
     subprocess.run([sys.executable, os.path.join(HERE, 'short_sfx_v8.py'), HERE], check=True)
     out = os.path.join(HERE, '..', '..', '..', 'Render', 'Shorts', 'S19_President.mp4'); vid = os.path.join(HERE, '_cartoon_video.mp4')

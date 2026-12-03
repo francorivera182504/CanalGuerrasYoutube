@@ -1,76 +1,68 @@
-# S19 President — completed second pass
+﻿# S19 President — completed fourth pass
 
-Completed locally on 2026-12-03. No commit or upload was performed. First-pass artwork, script, timing, validation and report are preserved in `_pass1_backup/`.
+Completed locally on 2026-12-03. No commit or upload was performed.
 
 ## Final exports
 
-| File | Duration | Dimensions / frame rate | Size |
+| File | Duration | Video | Size |
 |---|---:|---|---:|
-| `../../../Render/Shorts/S19_President.mp4` | 48.962 s | 1080×1920 / 30 fps | 30,710,339 bytes |
-| `../../../Render/Shorts/S19_upload.mp4` | 48.962 s | 1080×1920 / 30 fps | **9,270,234 bytes (9.27 MB)** |
+| `../../../Render/Shorts/S19_President.mp4` | 44.967 s | 1080 × 1920, 30 fps | 24,300,725 bytes |
+| `../../../Render/Shorts/S19_upload.mp4` | 44.967 s | 1080 × 1920, 30 fps | **8,079,310 bytes (8.08 MB)** |
 
-Both exports use H.264, yuv420p and AAC. The upload copy is below the strict decimal 10,000,000-byte limit. Its encoding used `libx264 -preset slow -crf 26 -pix_fmt yuv420p -tune animation -c:a aac -b:a 128k -movflags +faststart`. No bitrate cap or resolution reduction was needed.
+Upload encoding: H.264, slow preset, CRF 26, yuv420p, animation tuning, AAC 128 kb/s and faststart. No resolution reduction or bitrate-cap fallback was needed. Both exports passed full FFmpeg decoding.
 
-## Character and artwork
+The last spoken word ends at 43.773 s. The exported ending holds **1.194 s** afterward. The approximately 45-second result follows the latest request to remove the long ending hold.
 
-Edited every production image containing the president, preserving its composition, warm textured cartoon style and fictional facial identity:
+## Changes
 
-- `cartoon/bg_hook.png`
-- `cartoon/bg_football.png`
-- `cartoon/bg_biscuit.png`
-- `cartoon/bg_troops.png`
-- `cartoon/bg_stockpile.png`
-- `cartoon/bg_decision.png`
-- `cartoon/bg_road.png`
-- `cartoon/bg_beast.png` — including the small president inside the rear window.
-- `cartoon/bg_codename.png` — updated the background president while preserving the foreground dark-haired agent.
-- `cartoon/spr_president.png`
+- Retired the repeated generic full-body puppet. The active renderer uses twelve distinct integrated scene illustrations with scene-specific poses, perspective, lighting and occlusion.
+- Restored cohesive football, biscuit, troops, stockpile, decision, car, codename and seated-limo compositions. The president salutes among troops, holds a phone in the decision close-up, appears through the Beast's rear window and sits inside the limousine.
+- Generated three new illustrations: leaning over the hook desk, waving on the aircraft stairs with shoes and hand touching the platform/rail, and a seated desk composition for the ending. Images are in `cartoon/v4/`; exact prompts and provenance are recorded in `cartoon/prompts_pass4.json` and `cartoon/prompts.md`.
+- Added pose-specific native-image motion in `in_scene_motion_v4.py`: small head/torso movement, breathing and camera movement. Feathered interior masks keep original silhouettes, feet, seats, rail contacts and painted shadows anchored. These are subtle interior masks, not full-body cutouts with newly exposed backgrounds. This avoids floating edges, doubled limbs and mismatched mouth/arm patches.
+- Kept the briefcase opening, latch sparks, red glow, safety-cover flip and hovering finger. `case19_v4.py` places the case on the desk from frame zero with a contact shadow and small settling shake. The president leans behind the desk; his foreground arm comes from the same illustration and overlays the opening lid. The finger does not press the button.
+- Removed the white transition blend from `build_cartoon.py`. Scene changes are clean cuts.
+- Preserved tag wording and cues; moved the hook, football and biscuit tags into safe areas. The biscuit label sits on the blank card. Hid the earliest near-zero tag scale to avoid a tiny black dash.
+- Kept the refueling formation and cloud parallax.
+- Shortened the ending and added a continuous camera push. Updated the sound renderer's total duration so the existing music fade fits the new endpoint.
 
-The same fictional character now has golden-blond hair swept back and up, slightly tanned skin, a dark navy suit, a small US-flag lapel pin and a bright red tie. The tie extends clearly below the belt in the full-body sprite and codename scene. Natural pointing gestures appear in the stockpile and limousine interiors. The original expressive face remains fictional and respectful; no real person is named in narration or on screen.
+## Preserved content
 
-Generated `cartoon/bg_refuel.png`: a full sunset-cloud scene with a tanker above the presidential 747-style receiver and a connected refueling boom. Scene 008 now uses this full scene, with slow formation drift and a separately composited, feathered foreground cloud band moving faster for parallax. Aircraft proportions and wing visibility are preserved during the vertical crop.
+`guion.json`, `voz.wav` and `timeline.json` match the third-pass backup byte for byte. No TTS regeneration was necessary. Captions, all twelve script lines, SFX event times and SFX event volumes remain unchanged. The voice retains the approved “follows you everywhere you go” line.
 
-Used the built-in `image_gen.imagegen` tool for all ten character edits and the new full scene. No image API runner was used. Current production assets total **11 backgrounds and 3 sprites**, all **1024×1536**. Full prompts, source paths and references: `cartoon/prompts_pass2.json`; overview: `cartoon/prompts.md`.
+Historical claims and sources remain in `factcheck.md`. The glowing red button remains a fictional visual prop, as disclosed in the existing factcheck and upload packaging.
 
-## Script, facts, voice and timing
+## Visual review and validation
 
-- Replaced all 12 `guion.json` texts with the owner-supplied lines **exactly**, including punctuation. Checked equality for every line. Final script: **130 words**.
-- Rechecked `factcheck.md` against the new wording. No spoken line required alteration. “Nearly 3,750” rounds the official September 2023 stockpile of 3,748; scene 005 keeps **2023 STOCKPILE** fully visible from its first frame so the historical snapshot is not presented as an exact current count. This is not a deployed-warhead figure.
-- Reconfirmed the USAF primary source for the pictured Air Force aircraft's call sign and VC-25A refueling capability. The video does not claim refueling with a president aboard is routine.
-- Reran `Scripts/voz.py` at **+4%**, then `Scripts/short_join.py`, retaining `en-GB-RyanNeural`. Updated `audio/`, `voz.wav` and `timeline.json`. Narration timeline: **45.962 s**, followed by a three-second closing hold.
-- Retimed tags from the new word boundaries. Labels remain readable for at least a second before their scene ends; the stockpile date is persistent. Camera motion, ending walk and sound cues use the new scene timing.
-- Updated the pinned comment in `Paquete de subida (Codex).md` to explain the rounded warhead figure.
+Before final rendering, generated and visually inspected **91 frames**, sampled every 0.5 seconds plus the last video frame. Reviewed all six larger contact pages, exact scene-cut pairs and additional hook samples at 0.3, 0.6, 1.0, 1.5 and 2.2 seconds.
 
-## Review and validation
+Checked arm alignment, desk/case overlap, aircraft shoes and rail contact, rear car-window occlusion, seated limo perspective, faces and labels, opaque cuts and the ending. The conservative face/label check found **zero intersections** in dense samples.
 
-- Rendered and inspected frames at **0, 0.5 and 1 second**, plus a frame from every later scene after its label entrances, and the ending. Additional scene 008 frames checked the refueling composition.
-- Rebuilt **`review_contact_final.jpg`** in this folder and **`cartoon/review_contact_final.jpg`**. The two files match.
-- Corrected two preview issues before final rendering: moved scene 002's label away from the face and reframed scene 004 to preserve both eyes in the 9:16 crop.
-- Inspected all 12 scenes on the revised contact sheet. Checked the generated stockpile pointing hand and the small president in the car/codename scenes. White sprite mattes are removed by the existing renderer; the ending sprite has a ground-contact shadow.
-- Rendered `build_cartoon.py`, then ran `export_upload.py`. Both completed MP4s passed a full `ffmpeg -v error -xerror` decode. `ffprobe` confirmed duration, dimensions, frame rate, codecs and pixel format.
-- Extracted and visually reviewed compressed opening, stockpile, refueling and ending frames in `cartoon/export_review.png`.
-- Upload audio measurement: approximately **−15.12 LUFS integrated**, **−1.35 dBTP true peak**, **4.4 LU loudness range**. This is a signal measurement, not a human listening review.
-- Detailed metrics and scene-relative tag cues are saved in `validation.json`. `review_pass2.py` regenerates the review frames and contact sheets.
+After export, inspected six compressed key frames in `cartoon/v4/export_review.png`. Both final files decoded successfully. Upload audio measured **−15.17 LUFS integrated, −1.03 dBTP and 2.1 LU loudness range**. No additional loudness change was applied.
 
-## Failures and limits
+Review outputs:
 
-No tool, voice, render or export failure remained in this pass. All eleven image jobs completed. The two framing issues found in previews were corrected before the final render.
+- `review_contact_final.jpg`: final dense contact sheet, every 0.5 seconds.
+- `cartoon/review_contact_final.jpg`: identical copy.
+- `cartoon/v4/review/page_01.jpg` through `page_06.jpg`: larger review pages.
+- `cartoon/v4/review/clean_cuts.jpg`: transition review.
+- `validation.json`: timings, checks, preservation results, sizes and audio measurements.
 
-The refueling scene, generic briefcase contents, blank authentication card and storage racks are illustrations, not technical reconstructions. The animation uses 2D image transforms and cloud layers rather than an articulated character rig. First-pass recovery notes remain in `_pass1_backup/_codex_report.md`.
+## Corrections, failures and limitations
+
+The rejected third-pass standing puppet is archived in `_pass3_backup/` and is no longer loaded. Earlier backups remain available.
+
+Preview review led to corrections to hook framing/desktop continuation, the same-image foreground-arm mask and label placement. All three new image generations completed. No blocking image generation, rendering or export failure remains. An initial report-writing patch was rejected because it targeted the same file twice; the report was then written successfully.
+
+Character motion is intentionally restrained and scene-specific. There is no forced lip-sync or mismatched gesture swap. This pass prioritizes cohesive illustration, stable contact points and clean silhouettes over large puppet movements.
 
 ## Rebuild
 
-From repository root:
+Run from this folder:
 
 ```powershell
-python Scripts/voz.py "Guiones/Shorts/S19 - President/guion.json" "Guiones/Shorts/S19 - President/audio" +4%
-python Scripts/short_join.py "Guiones/Shorts/S19 - President"
-```
-
-From this folder:
-
-```powershell
-python review_pass2.py
+python review_pass4.py
 python build_cartoon.py
 python export_upload.py
 ```
+
+Inspect the review frames before final rendering when changing artwork or motion. Nothing was committed or uploaded.

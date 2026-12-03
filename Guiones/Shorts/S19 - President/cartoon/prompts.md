@@ -1,21 +1,11 @@
-# Third-pass image generation
+# Current production artwork: pass four
 
-Current exact prompts and original generated paths are in `prompts_pass3.json`. All 21 jobs used the built-in `image_gen.imagegen` tool.
+The active artwork is in `v4/scene_*.png`, with a distinct integrated composition for each of the twelve scenes. Exact new prompts and source provenance are in `prompts_pass4.json`.
 
-## Active cut-out layers
+Three new full scenes were generated with the built-in `image_gen.imagegen` tool: a president leaning over the hook desk, a properly grounded president waving from the aircraft stair landing, and a seated desk close-up for the ending. The other scene-specific paintings were restored from pass two. The refueling painting remains unchanged.
 
-`pres_body.png`, `pres_head_closed.png`, `pres_head_talk.png`, `pres_head_blink.png`, `pres_arm_point.png`, `pres_arm_rest.png`, `pres_arm_salute.png`, `pres_arm_phone.png`.
+`in_scene_motion_v4.py` applies small feathered movements to native pixels inside each scene's own head/torso regions. It keeps the original silhouette, lighting, clothing perspective, contact shadows, seated pose, rail grip and feet. It deliberately avoids replacement faces, floating joints and whole-body slides. The hook's foreground reaching arm is extracted from its own leaning painting and composited in front of the opening lid.
 
-All parts were generated on pure-white requested mattes in the established warm illustrated style, with golden-blond hair, slightly tanned skin, navy suit, long red tie and flag pin. White is keyed at runtime. Native aspect ratios vary by component so a horizontal pointing arm is not distorted into a portrait shape. `puppet19.py` registers and scales the neck and shoulder pivots; the original full-body PNG is no longer used by the renderer.
+`case19_v4.py` retains the closed case, lid, interior and clear-cover assets from pass three. The case starts on the desktop with a contact shadow; the red button remains a fictional visual prop and is not pressed.
 
-## Hinged briefcase layers
-
-`case_closed.png`, `case_lid.png`, `case_inside.png`, `cover.png`.
-
-These are invented cinematic props with consistent black leather and brass hardware. The clear cover is keyed through its interior as well as around its border. The red button is fictional and is never pressed; its glow, ring and clear cover are composited animation effects.
-
-## Rebuilt backgrounds
-
-`bg_hook.png`, `bg_football.png`, `bg_biscuit.png`, `bg_troops.png`, `bg_stockpile.png`, `bg_decision.png`, `bg_road.png`, `bg_beast.png`, `bg_codename.png` were edited to remove the president completely and reconstruct their rooms, troops, racks, seats or corridor. Other people are preserved. The football background also includes the requested fictional covered red button. Tarmac and refueling backgrounds already had no president and remain unchanged.
-
-Pass-two images and documentation are preserved in `../_pass2_backup/`. Pass-one material remains in `../_pass1_backup/`.
+The old full-body puppet and its part assets are retained for history, but are not loaded by the active renderer. Prior production files are preserved in `_pass3_backup/`, `_pass2_backup/` and `_pass1_backup/`.

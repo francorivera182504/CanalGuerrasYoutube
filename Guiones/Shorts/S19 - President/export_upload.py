@@ -30,7 +30,9 @@ for path in [MASTER, UPLOAD]:
     video = next(s for s in info['streams'] if s['codec_type'] == 'video')
     audio = next(s for s in info['streams'] if s['codec_type'] == 'audio')
     duration = float(info['format']['duration'])
-    assert 45 <= duration <= 55, duration
+    assert 44.5 <= duration <= 55, duration
+    last_word=max(w["e"] for w in json.loads((HERE / "timeline.json").read_text())["words"])
+    assert duration-last_word <= 1.2+1/30, (duration,last_word)
     assert (video['width'], video['height']) == (1080, 1920)
     assert video['codec_name'] == 'h264' and video['pix_fmt'] == 'yuv420p'
     assert audio['codec_name'] == 'aac'
