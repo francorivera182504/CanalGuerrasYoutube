@@ -1,0 +1,13 @@
+Third pass on S19 (owner feedback): "the president is a PNG that barely does anything, only the scenery changes; make him more interactive and animated; the briefcase must have a button (a bit of clickbait is OK) and an opening animation that looks nice". Do it all yourself, then update ./_codex_report.md.
+
+A. PUPPET PRESIDENT (cut-out animation, same Trump-nod design and style):
+- Generate separate layer sprites on pure white #FFFFFF: pres_body (torso+legs+left arm, no head, no right arm), pres_head_talk (mouth open), pres_head_closed (mouth closed), pres_head_blink (eyes closed), pres_arm_point (right arm pointing), pres_arm_rest (right arm down), pres_arm_salute, pres_arm_phone (holding phone). Same scale/lighting so they assemble cleanly (neck and shoulder joints overlap a bit).
+- Re-generate the backgrounds WITHOUT the president in them (keep everything else: rooms, troops, warhead hall, limo interior, colonnade, tarmac), so the puppet is composed on top.
+- In scenes19.py build a puppet() renderer: head bobs and tilts, blinks every 2-4 s, mouth flaps in sync with the voice (use RMS of voz.wav per frame -> talk/closed), arm rotates around the shoulder pivot (point on key words, salute on troops, phone on "minutes to decide"), small breathing scale on body, entrances (walks/slides in), reacts with a quick shake or lean on big numbers. He should be moving in every scene he appears.
+
+B. BRIEFCASE HOOK (scene 001, from frame 0):
+- Sprites: case_closed (black leather nuclear briefcase, front view), case_lid (the lid alone), case_inside (open interior with a big glowing RED BUTTON under a flip-up clear safety cover, plus folders/phone), cover (the clear cover alone).
+- Animation 0-1.2 s: case slams onto the desk with shake + dust, latches pop (small spark), lid swings open (rotate/scale-y squash from the hinge with overshoot), red light burst/glow spreading, safety cover flips up, the button pulses red; around 1.5-2.5 s the president's finger hovers over the button (do NOT press it). Add matching SFX (thud, latch clicks, low alarm hum, soft beep pulse) at modest volume.
+- Line 002 currently says "not a big red button", which contradicts the visual. Change line 002 to: "It's called the football, and it follows you everywhere you go." Re-run voz.py (+4%) and short_join.py.
+
+C. Keep tags, captions and all other lines. Test frames (0, 0.3, 0.6, 1.0, 1.5, 2.2 and one per scene), check that the puppet joints look right (no gaps, no floating head), fix, render, export ../../../Render/Shorts/S19_upload.mp4 under 10 MB, rewrite review_contact_final.jpg. Do not commit or upload.

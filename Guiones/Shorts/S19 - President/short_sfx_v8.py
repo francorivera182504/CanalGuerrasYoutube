@@ -95,6 +95,18 @@ def jet(d):
     n = int(d * SR); tt = np.arange(n) / SR
     return lp(rng.standard_normal(n), 0.12) * 0.7 + np.sin(2 * np.pi * (600 + 500 * tt / d) * tt) * 0.12
 
+def thud(d=.55):
+    n=int(d*SR); tt=np.arange(n)/SR
+    return np.sin(2*np.pi*(78*tt-18*tt*tt))*np.exp(-tt*15)+lp(rng.standard_normal(n),.045)*np.exp(-tt*24)*.6
+
+def beep(d=.14):
+    tt=np.arange(int(d*SR))/SR
+    return np.sin(2*np.pi*560*tt)*np.sin(np.pi*tt/d)**2
+
+def alarm(d):
+    tt=np.arange(int(d*SR))/SR
+    return (np.sin(2*np.pi*120*tt)+.25*np.sin(2*np.pi*240*tt))*(.6+.4*np.sin(2*np.pi*.8*tt)**2)
+
 def norm(x, v): return x / (np.abs(x).max() + 1e-9) * v
 
 def main():
@@ -108,8 +120,8 @@ def main():
     if cfg.get("whoosh_cuts"):
         for s in tl["timeline"][1:]:
             put(norm(whoosh(), 0.10), s["start"] - 0.3)
-    gen = {"whoosh": (whoosh, 0.08), "boom": (boom, 0.32), "click": (click, 0.22), "pop": (pop, 0.08), "mg": (mg, 0.13), "creak": (creak, 0.10)}
-    longg = {"fire": (fire, 0.10), "planes": (planes, 0.10), "rotor": (rotor, 0.4), "jet": (jet, 0.3)}
+    gen = {"thud": (thud, 0.14), "beep": (beep, 0.035), "whoosh": (whoosh, 0.08), "boom": (boom, 0.32), "click": (click, 0.22), "pop": (pop, 0.08), "mg": (mg, 0.13), "creak": (creak, 0.10)}
+    longg = {"alarm": (alarm, 0.038), "fire": (fire, 0.10), "planes": (planes, 0.10), "rotor": (rotor, 0.4), "jet": (jet, 0.3)}
     for e in cfg.get("events", []):
         if e["type"] in gen:
             f, v = gen[e["type"]]; put(norm(f(), e.get("vol", v)), e["t"])

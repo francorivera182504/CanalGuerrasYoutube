@@ -21,3 +21,10 @@ All spoken numbers: 1.3 million is rounded; nearly 3,750 rounds the official Sep
 
 
 Second-pass scope: all twelve owner-supplied lines are retained verbatim. Scene 007 describes the pictured U.S. Air Force presidential jet, not an arbitrary aircraft. Scene 008 depicts the publicly documented VC-25A refueling capability; it is not a claim that refueling with a president aboard is routine. [USAF primary fact sheet](https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104588/vc-25-air-force-one/) reconfirmed both points. The president remains fictional; requested blond hair, red tie and flag pin are stylistic cues. No real person is named in narration or on screen.
+
+
+## Third-pass visual dramatization
+
+The owner requested a conspicuous fictional red button and hinged safety cover for the opening. These are invented visual props. The real nuclear football contains information and communications supporting presidential decision-making; it is not a pushbutton launch device. The illustrated button is never pressed. The revised line 002 is exactly: ?It's called the football, and it follows you everywhere you go.? This describes the aide keeping the case near the president, as supported by the CRS/Brookings sources above. The previous NO BUTTON visual label was replaced with ALWAYS NEARBY to match this revised narration. Other eleven spoken lines are unchanged from pass two.
+
+The description and pinned comment disclose the fictional button. The stockpile remains a dated September 2023 snapshot, rounded to nearly 3,750, with a persistent 2023 STOCKPILE label. No operational nuclear launch instructions, actual authentication codes or real technical console are depicted.
