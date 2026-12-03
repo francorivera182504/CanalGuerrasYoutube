@@ -1,0 +1,16 @@
+You are making a complete 45-55 s vertical YouTube Short for the history/war channel WarMap Stick, in THIS folder. Do as much as you can yourself; at the end write ./_codex_report.md listing what you did and anything that failed.
+
+TOPIC: "You're the President of the United States" — second person POV, curious and surprising facts about what comes with the job: the nuclear "football" briefcase that follows you everywhere, the "biscuit" card with launch codes, command of ~1.3 million active-duty troops, the ~3,700-warhead stockpile (verify), minutes to decide on a launch, Air Force One, the armored limo "The Beast", Secret Service code names, the President usually can't drive on public roads, etc. Pick the 10-12 strongest, VERIFY every number with reliable sources (cite them in ./factcheck.md), keep it neutral: a FICTIONAL generic president, never a real person's face, name or party.
+
+HOOK (most important): line 1 must be aggressive and visual, e.g. "You're the President of the United States, and the man behind you carries a briefcase that can end the world." Frame 0 must already have motion (briefcase snapping open with red glow / alarm light / camera shake). End with a question for comments.
+
+STYLE: exactly like ./refs/style_mask.png (detailed warm cartoon illustration, thick outlines, expressive close-ups, rich lighting). Use your image generation tool. Make ~9-10 portrait 1024x1536 full scenes saved as ./cartoon/bg_*.png (one per line or so; close-ups, dramatic angles) plus 2-3 sprites on pure white #FFFFFF saved as ./cartoon/spr_*.png for things that must MOVE (e.g. the briefcase, the president walking, Air Force One). The president character must look the same in every image (fictional middle-aged person in dark suit, no real likeness). No text inside images except tiny unavoidable details.
+
+PIPELINE (already in this repo, reuse it):
+1. Script: write ./guion.json like ../S18 - Vietnam/guion.json (12 scenes, ~120 words, field "text").
+2. Voice: from repo root run  python Scripts/voz.py "Guiones/Shorts/S19 - President/guion.json" "Guiones/Shorts/S19 - President/audio" +4%   then   python Scripts/short_join.py "Guiones/Shorts/S19 - President"   (creates voz.wav + timeline.json).
+3. Animation: ./build_cartoon.py is the S18 renderer; it exec()s a scenes file. Copy ../S18 - Vietnam/scenes18.py as ./scenes19.py, change the exec filename in build_cartoon.py and the output to Render/Shorts/S19_President.mp4, and write a scene(sid,u,dur) for each of the 12 scenes: camera push/pan, sprites moving, yellow tag() labels (2-3 words), effects (red alarm pulse, glow, sparks, rain, etc.). Keep sounds subtle (helicopter/plane low vol, short). Captions are already handled.
+4. Test: python build_cartoon.py --frame 0 0.5 1 <one time per scene> and LOOK at the frames; fix anything off (sprites floating, tags covering faces, empty first frame).
+5. Render: python build_cartoon.py  then make ../../../Render/Shorts/S19_upload.mp4 under 10 MB with ffmpeg (-c:v libx264 -preset slow -crf 25..27 -pix_fmt yuv420p -tune animation -c:a aac -b:a 128k -movflags +faststart).
+6. Write "./Paquete de subida (Codex).md": TITLE (+2 alt, <=60 chars), DESCRIPTION (2 lines, 2-3 hashtags), TAGS (<=400 chars), PINNED COMMENT.
+Do NOT commit, do NOT upload anywhere.

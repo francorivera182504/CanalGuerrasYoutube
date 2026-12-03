@@ -1,0 +1,90 @@
+{
+  "title": "You're the President of the United States",
+  "voice": "en-GB-RyanNeural",
+  "scenes": [
+    {
+      "id": "001",
+      "chapter": "S. SHORT",
+      "style": "MAP",
+      "headline": "",
+      "text": "You're the President of the United States, and the man behind you carries a briefcase that can unleash nuclear war."
+    },
+    {
+      "id": "002",
+      "chapter": "S. SHORT",
+      "style": "MAP",
+      "headline": "",
+      "text": "It's called the football. Inside: attack plans, not a big red button."
+    },
+    {
+      "id": "003",
+      "chapter": "S. SHORT",
+      "style": "MAP",
+      "headline": "",
+      "text": "In your pocket, the biscuit: a card with codes that prove it's really you."
+    },
+    {
+      "id": "004",
+      "chapter": "S. SHORT",
+      "style": "MAP",
+      "headline": "",
+      "text": "You command about one point three million active-duty troops."
+    },
+    {
+      "id": "005",
+      "chapter": "S. SHORT",
+      "style": "MAP",
+      "headline": "",
+      "text": "And nearly three thousand seven hundred and fifty nuclear warheads."
+    },
+    {
+      "id": "006",
+      "chapter": "S. SHORT",
+      "style": "MAP",
+      "headline": "",
+      "text": "If missiles are coming, you may have only minutes to decide."
+    },
+    {
+      "id": "007",
+      "chapter": "S. SHORT",
+      "style": "MAP",
+      "headline": "",
+      "text": "Your plane only becomes Air Force One when you step aboard."
+    },
+    {
+      "id": "008",
+      "chapter": "S. SHORT",
+      "style": "MAP",
+      "headline": "",
+      "text": "It can even refuel in midair."
+    },
+    {
+      "id": "009",
+      "chapter": "S. SHORT",
+      "style": "MAP",
+      "headline": "",
+      "text": "Your armored limousine is nicknamed the Beast."
+    },
+    {
+      "id": "010",
+      "chapter": "S. SHORT",
+      "style": "MAP",
+      "headline": "",
+      "text": "Secret Service agents talk about you using a code name."
+    },
+    {
+      "id": "011",
+      "chapter": "S. SHORT",
+      "style": "MAP",
+      "headline": "",
+      "text": "And yet, you usually can't drive yourself on public roads."
+    },
+    {
+      "id": "012",
+      "chapter": "S. SHORT",
+      "style": "MAP",
+      "headline": "",
+      "text": "Would you take this job? Tell me in the comments."
+    }
+  ]
+}
